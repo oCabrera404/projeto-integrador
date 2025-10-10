@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\FuncionarioController;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\UserController;
 
@@ -8,3 +9,5 @@ Route::get('/', function () {
 });
 
 Route::resource('user', UserController::class);
+Route::resource('produto', ProdutoController::class);
+Route::resource('funcionario', FuncionarioController::class);
